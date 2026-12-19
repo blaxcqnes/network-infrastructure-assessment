@@ -39,7 +39,7 @@ network-infrastructure-assessment/
 # pfSense Firewall Rules
 
 ## 1. Network Topology
-![Network Topology](01_network_topology.png)
+![Network Topology](screenshots/01_network_topology.png)
 
 ## 2. Network Configuration
 
