@@ -1,0 +1,37 @@
+# pfSense Segmentation Validation
+Date: 2026-12-19T12:11:33Z
+Source: Kali Linux (Segment A)
+Target: Ubuntu OwnCloud (Segment B - 192.168.20.10)
+
+## 1. Allowed service check (HTTP/HTTPS)
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 15:11 +0300
+Nmap scan report for 192.168.57.100
+Host is up.
+
+PORT    STATE    SERVICE
+80/tcp  filtered http
+443/tcp filtered https
+
+Nmap done: 1 IP address (1 host up) scanned in 3.69 seconds
+
+## 2. Restricted management/file ports (expect filtered or closed)
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 15:11 +0300
+Nmap scan report for 192.168.57.100
+Host is up (0.0030s latency).
+
+PORT     STATE    SERVICE
+22/tcp   open     ssh
+445/tcp  filtered microsoft-ds
+3389/tcp filtered ms-wbt-server
+
+Nmap done: 1 IP address (1 host up) scanned in 1.83 seconds
+
+## 3. Broad top-ports check
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 15:11 +0300
+Nmap scan report for 192.168.57.100
+Host is up (0.0030s latency).
+Not shown: 99 filtered tcp ports (no-response)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap done: 1 IP address (1 host up) scanned in 2.35 seconds
