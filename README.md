@@ -1,6 +1,6 @@
-# **Network Infrastructure Assessment**
+# Network Infrastructure Assessment
 
-## **Project Overview**
+## Project Overview
 
 A virtualized network segmentation and firewall hardening lab built on a Manjaro Linux host. The project isolates a client/attacker segment from a self-hosted cloud server segment using a three-interface pfSense firewall, enforces service-specific routing policies, and verifies enforcement through active scanning and log inspection.
 
@@ -125,3 +125,7 @@ Example:
 nmap -Pn -p 22,80,443 192.168.57.100
 ssh admin@192.168.57.100
 ```
+
+## Conclusion
+
+This project displays network infrastructure security assessment, focusing on firewall configuration, network segmentation and access control using pfSense and Ubuntu Server. By restricting inter-network communication to only required/specific servers, the project confirms that unauthorized connections can be blocked while legitimate client-to-server traffics remain functional.
